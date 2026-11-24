@@ -5,8 +5,7 @@ controles PlayStation para o PC**. Os controles conectam no Zhihe por Bluetooth 
 USB, um **DualShock 4 com fio** (ou um **controle Xbox 360**) por controle — sem drivers, sem DS4Windows,
 sem Bluetooth no PC.
 
-> **Versão 0.5.0 — BETA.** O sistema e o programa estão em uso e testados; a instalação pela imagem
-> (kit do Release) ainda está em teste. Faça por sua conta e risco.
+> **Versão 0.5.0.** A instalação apaga o sistema original do Zhihe — faça por sua conta e risco.
 
 ## O que faz
 
@@ -41,12 +40,16 @@ dentro. Em resumo (Windows):
 
 1. Extraia o zip e coloque ao lado a pasta `platform-tools` do Android
    ([SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)).
-2. Ligue o Zhihe (com o Android de fábrica) no PC e rode o **`instalar.bat`**, opção 1.
+2. **Zhihe com o Android de fábrica:** prepare pelo **modo EDL** com a ferramenta
+   [edl](https://github.com/bkerler/edl) — backup do `persist`, tabela de partições nova, `persist`
+   de volta, lk2nd/qhypstub/tz (comandos no `LEIA-ME.txt`; pontos de teste na
+   [wiki do Zhihe](https://wiki.nura.eco/wiki/Zhihe_series_LTE_dongles_(generic-zhihe)#Debug_UART_pin_and_test_pins)).
+3. Rode o **`instalar.bat`**: ele grava o sistema pelo fastboot do lk2nd (~7 minutos). Os drivers do
+   fastboot e do EDL vêm no kit (`driver_fastboot.ps1`) — não precisa do Zadig.
 
-O instalador faz o **backup do `persist`** (calibração do rádio) **do próprio aparelho** antes de
-trocar a tabela de partições, e o devolve depois — cada Zhihe tem o seu. As partições de firmware
-(modem, IMEI etc.) ficam onde estão. Sem adb com root, use o modo EDL (detalhes no `LEIA-ME.txt` e na
-[wiki do Zhihe](https://wiki.nura.eco/wiki/Zhihe_series_LTE_dongles_(generic-zhihe)#Debug_UART_pin_and_test_pins)).
+O **`persist`** (calibração do rádio) é **de cada aparelho**: faça o backup do seu antes de trocar a
+tabela e grave-o de volta — nunca use o de outro Zhihe. As partições de firmware (modem, IMEI etc.)
+ficam onde estão.
 
 ### 2. Programa do Windows
 
