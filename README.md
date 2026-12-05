@@ -5,7 +5,7 @@ controles PlayStation para o PC**. Os controles conectam no Zhihe por Bluetooth 
 USB, um **DualShock 4 com fio** (ou um **controle Xbox 360**) por controle — sem drivers, sem DS4Windows,
 sem Bluetooth no PC.
 
-> **Versão 0.5.2.** A instalação apaga o sistema original do Zhihe — faça por sua conta e risco.
+> **Versão 0.5.3.** A instalação apaga o sistema original do Zhihe — faça por sua conta e risco.
 
 ## O que faz
 
@@ -35,7 +35,7 @@ O **PlayStation Controller Manager** (Windows 10/11) mostra os controles conecta
 
 ### 1. Sistema do Zhihe
 
-Baixe o **`zhihe-imagem-0.5.2.zip`** do [Release](../../releases) e siga o `LEIA-ME.txt` que vem
+Baixe o **`zhihe-imagem-0.5.3.zip`** do [Release](../../releases) e siga o `LEIA-ME.txt` que vem
 dentro. Em resumo (Windows):
 
 1. Extraia o zip e coloque ao lado a pasta `platform-tools` do Android
@@ -53,7 +53,7 @@ ficam onde estão.
 
 ### 2. Programa do Windows
 
-Baixe e rode o **`Instalar-PlayStation-Controller-Manager-0.5.0.exe`** do [Release](../../releases).
+Baixe e rode o **`Instalar-PlayStation-Controller-Manager-0.5.3.exe`** do [Release](../../releases).
 
 ### 3. Atualizações
 
